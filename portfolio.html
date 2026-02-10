@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Work - Stellar Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Brand Sob</a>
+            <ul class="nav-links">
+                <li class="nav-close"><i class="fas fa-times"></i></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content" id="international">
+            <h2>International Work</h2>
+            <p class="text-center max-width-700 mx-auto mt-n20 mb-60">Projects we've delivered for ambitious clients across the globe.</p>
+            <div class="portfolio-grid">
+                <a href="#" class="portfolio-item">
+                    <img src="https://picsum.photos/seed/p-int1/800/600" alt="Global Commerce">
+                    <div class="portfolio-info">
+                        <h3>Global Commerce</h3>
+                        <p>E-commerce Platform</p>
+                    </div>
+                </a>
+                <a href="#" class="portfolio-item">
+                    <img src="https://picsum.photos/seed/p-int2/800/600" alt="Euro Travels">
+                    <div class="portfolio-info">
+                        <h3>Euro Travels</h3>
+                        <p>Booking Website</p>
+                    </div>
+                </a>
+                <a href="#" class="portfolio-item">
+                    <img src="https://picsum.photos/seed/p-int3/800/600" alt="Asia Logistics">
+                    <div class="portfolio-info">
+                        <h3>Asia Logistics</h3>
+                        <p>Supply Chain App</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="content" id="national">
+            <h2>National Work</h2>
+            <p class="text-center max-width-700 mx-auto mt-n20 mb-60">Work we're proud to have done for leading businesses in our home country.</p>
+            <div class="portfolio-grid">
+                <a href="#" class="portfolio-item">
+                    <img src="https://picsum.photos/seed/p-nat1/800/600" alt="Local Biz">
+                    <div class="portfolio-info">
+                        <h3>Local Biz</h3>
+                        <p>Marketing Site</p>
+                    </div>
+                </a>
+                <a href="#" class="portfolio-item">
+                    <img src="https://picsum.photos/seed/p-nat2/800/600" alt="State Services">
+                    <div class="portfolio-info">
+                        <h3>State Services</h3>
+                        <p>Government Portal</p>
+                    </div>
+                </a>
+                 <a href="#" class="portfolio-item">
+                    <img src="https://picsum.photos/seed/p-nat3/800/600" alt="Home Grown">
+                    <div class="portfolio-info">
+                        <h3>Home Grown</h3>
+                        <p>Branding & Identity</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Brand Sob</h3>
+                <p>Building the future, one line of code at a time. We create beautiful and functional digital experiences.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:hello@stellarsolutions.dev">hello@stellarsolutions.dev</a></p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Stellar Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+
+    <div id="portfolio-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-img" src="" alt="Portfolio Image">
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+</body>
+</html>
